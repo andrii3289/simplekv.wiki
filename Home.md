@@ -1,0 +1,14 @@
+Welcome to the simplekv wiki!
+
+This project is simple key-value storage based on flask rest api <br>
+By default it will listen on `localhost:8080`<br>
+After launching with python server.py you should obtain token at `localhost:8080/token`.<br>
+After that you can use your personal storage.<br>
+To add file you need to launch:<br>
+`curl -H "token:<your_token>" -X POST localhost:8080/<name_of_file>/<key>/<value>`.<br>
+To delete certain key you need to launch:<br>
+`curl -H "token:<your_token>" -X DELETE localhost:8080/<name_of_file>/<key>`.<br>
+To delete whole file you need to launch:<br>
+`curl -H "token:<your_token>" -X DELETE localhost:8080/<name_of_file>`.<br>
+And for request your full file you need to launch:<br>
+`curl -H "token:<your_token>" localhost:8080/<name_of_file>"`.
