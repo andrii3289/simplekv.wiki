@@ -10,6 +10,8 @@ To delete certain key you need to launch:<br>
 `curl -H "token:<your_token>" -X DELETE localhost:8080/<name_of_file>/<key>`.<br>
 To delete whole file you need to launch:<br>
 `curl -H "token:<your_token>" -X DELETE localhost:8080/<name_of_file>`.<br>
+For obtain certain value you need to launch:
+`curl -H "token:<your_token>" localhost:8080/<name_of_file>/<key>`.<br>
 And for request your full file you need to launch:<br>
 `curl -H "token:<your_token>" localhost:8080/<name_of_file>"`.<br>
 This script will also create `tokens_base` file with working tokens and directory for each token under your working directory.
