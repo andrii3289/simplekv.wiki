@@ -1,6 +1,7 @@
 Welcome to the simplekv wiki!
 
 This project is a simple key-value storage based on flask rest api. <br>
+Requirements: flask, python2.7.<br>
 By default it will listen on `localhost:8080`.<br>
 After launching with python server.py you should obtain token at `localhost:8080/token`.<br>
 After that you can use your personal storage.<br>
